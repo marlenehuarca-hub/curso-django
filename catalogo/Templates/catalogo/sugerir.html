@@ -1,0 +1,6 @@
+<h1>Sugerir un libro</h1>
+<form method="post" novalidate>
+    {% csrf_token %}
+    {{ form }}
+    <button type="submit">Enviar Sugerencia</button>
+</form>
