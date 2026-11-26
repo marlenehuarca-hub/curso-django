@@ -1,0 +1,6 @@
+Marlene Huarca Guardia
+¿ Qué ventajas tiene meter un calculo en una función?
+
+Una función sirve para guardar un cálculo y poder
+usarlo muchas veces. Así el programa queda más limpio,
+más fácil de entender y se escribe menos código.
