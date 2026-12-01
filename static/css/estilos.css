@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    margin: 0;
+}
+nav {
+    background-color: #1a2b4a;
+    padding: 14px 40px;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 20px;
+}
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+h1 {
+    color: #1a2b4a;   
+}
+.agotado {
+    color: #b00020;
+}
+footer {
+    text-align: center;
+    color: #666;
+    padding: 20px;
+}

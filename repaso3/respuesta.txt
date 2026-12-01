@@ -1,0 +1,8 @@
+Marlene Huarca Guardia
+«¿Qué ataque evita {% csrf_token %} y qué pasa si lo quitas
+de la plantilla del formulario?»
+
+El token {% csrf_token %} evita ataques o intentos de 
+otras páginas web de enviar información sin permiso del
+usuario. Y si lo llegaramos a quitar el token. Django
+bloqueara el envio y mostrara un error de seguridad.

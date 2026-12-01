@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block titulo %}Cátalogo{% endblock %}
+{% block contenido %}
+<hi>Catálogo</hi>
+<ul>
+{% for libro in libros %}
+    <li>
+        <a href="{% url 'detalle_libro' libro.id %}">{{ libro.titulo }}</a>
+        — {{ libro.autor }}
+        {% if libro.disponible %}
+            <span>Disponible</span>
+        {% else %}
+            <span class="agotado">Agotado</span>
+        {% endif %}
+    </li>
+{% empty %}
+    <li>No hay libros en el catálogo.</li>
+{% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,9 @@
+Marlene HUarca Guardia
+
+¿Qué diferencia hay entre un proyecto y una app?
+
+Un proyecto es la estrura principal donde albergara las diferentes app. El proyecto
+lo podriamos ver como si fuera una casa terminada y las app como si fueran las habitaciones
+sin proyecto no existirian las app, ya que proyecto es la estructura principal de Django y 
+contiene la configuración general de la aplicación web. Las app solo van a realizar funciones
+especificas dentro del proyecto.

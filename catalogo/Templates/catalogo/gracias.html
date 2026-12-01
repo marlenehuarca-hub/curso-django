@@ -1,2 +1,7 @@
+{% extends "base.html" %}
+{% block titulo %}Gracias{% endblock %}
+{% block contenido %}
 <h2>¡Gracias por tu sugerencia!</h2>
 <p>Hemos recibido tus datos correctamente.</p>
+<p><a href="{% url 'lista_libro'}">Volver al catálogo</a></p>
+{% endblock %}

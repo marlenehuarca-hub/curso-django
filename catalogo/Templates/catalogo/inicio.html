@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block titulo %}Inicio{% endblock %}
+{% block contenido %}
+<hi>Biblioteca</hi>
+<p>Tenemos {{libros|length }} libros en el catálogo.</p>
+<p><a href="{% url 'lista_libros' %}">ver catálogo</a></p>
+{% endblock %}

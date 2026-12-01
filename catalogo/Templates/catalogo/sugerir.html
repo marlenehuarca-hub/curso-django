@@ -1,6 +1,10 @@
-<h1>Sugerir un libro</h1>
+{% extends "Base.html" %}
+{% block titulo %}Sugerir un libro{% endblock %} 
+{% block contenido %}
+<hi>Sugerir un libro</hi>
 <form method="post" novalidate>
     {% csrf_token %}
     {{ form }}
-    <button type="submit">Enviar Sugerencia</button>
+    <button type="submit">Enviar sugerencia</button>
 </form>
+{% endblock %}

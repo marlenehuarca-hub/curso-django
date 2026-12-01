@@ -1,25 +1,16 @@
 from django.shortcuts import redirect, render
-from django.http import HttpResponse
+from django.http import Http404, HttpResponse
 from .datos import LIBROS
 from .forms import SugerenciaForm
 
 def inicio(request):
-    return HttpResponse(f"Biblioteca - {len(LIBROS)} libros en el catalogo")
+    return render(request, 'catalogo/inicio.html')
 
 def lista_libros(request):
-    texto = "<h1>Catálogo</h1><ul>"
-    for libro in LIBROS:
-        texto += f"<li>{libro['titulo']}</li>"
-    texto += "</ul>"
-    return HttpResponse(texto)
+    return render(request, 'catalogo/lista_libros.html',{'libros': LIBROS})
 
 def libros_disponibles(request):
-    texto = "<h1>Libros disponibles</h1><ul>"
-    for libro in LIBROS:
-        if libro['disponible']:
-            texto += f"<li>{libro['titulo']}</li>"
-    texto += "</ul>"
-    return HttpResponse(texto)
+    return render(request, 'catalogo/lista_libros.html', {'libros': LIBROS})
 
 def sugerir(request):
     if request.method == 'POST':
@@ -35,5 +26,16 @@ def sugerir(request):
 
 def gracias(request):
     return render(request, 'catalogo/gracias.html')
+
+def detalle_libro(request, pk):
+    for libro in LIBROS:
+        if libro ['id'] == pk:
+            return render(
+                request,
+                'catalogo/detalle_libro.html',
+                {'libro': libro},
+            )
+    raise Http404('No existe ese libro')
+
 # Create your views here.
  
