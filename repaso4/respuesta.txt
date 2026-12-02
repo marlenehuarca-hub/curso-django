@@ -1,0 +1,5 @@
+Marlene Huarca Guardia
+¿Qué problema resuelve base.html?
+base.html sirve para no repetir el mismo código en todas las páginas.
+Gracias a ella, las demás plantillas heredan
+el mismo menú y diseño general y solo tienen que añadir su contenido.
