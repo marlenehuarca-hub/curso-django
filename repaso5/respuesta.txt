@@ -1,0 +1,11 @@
+Marlene HUarca Guardia
+
+¿Qué diferencia hay entre el código de servidor y el código del navegador?
+
+El código del servidor se ejecuta en el servidor y se 
+genera la página. El código del navegador se ejecuta 
+en el navegador del usuario y permite interactuar con la
+página.
+Además el código del servidor se ejecuta en Django utlizando
+Python, mientras que el código del navegador se hace utlizando
+JavaScript.

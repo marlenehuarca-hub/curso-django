@@ -23,7 +23,8 @@ urlpatterns = [
     path('',include('catalogo.urls')),
     path('repaso3/',include('repaso3.urls')),
     path('repaso2/',include('repaso2.urls')),
-    path('repaso4/',include('repaso4.urls'))
+    path('repaso4/',include('repaso4.urls')),
+    path('repaso5/',include('repaso5.urls'))
     ,
 ]
 

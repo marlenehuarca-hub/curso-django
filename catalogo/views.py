@@ -1,13 +1,16 @@
-from django.shortcuts import redirect, render
-from django.http import Http404, HttpResponse
+from django.shortcuts import get_object_or_404, redirect, render
+from django.http import HttpResponse
 from .datos import LIBROS
 from .forms import SugerenciaForm
+from .models import Libro
 
 def inicio(request):
-    return render(request, 'catalogo/inicio.html')
+    libros = Libro.objects.all()
+    return render(request, 'catalogo/inicio.html', {'libros': libros})
 
 def lista_libros(request):
-    return render(request, 'catalogo/lista_libros.html',{'libros': LIBROS})
+    libros = Libro.objects.all()
+    return render(request, 'catalogo/lista_libros.html',{'libros': libros})
 
 def libros_disponibles(request):
     return render(request, 'catalogo/lista_libros.html', {'libros': LIBROS})
@@ -28,13 +31,12 @@ def gracias(request):
     return render(request, 'catalogo/gracias.html')
 
 def detalle_libro(request, pk):
-    for libro in LIBROS:
-        if libro ['id'] == pk:
-            return render(
-                request,
-                'catalogo/detalle_libro.html',
-                {'libro': libro},
-            )
+    libro = get_object_or_404(Libro, pk=pk)
+    return render(
+        request,
+        'catalogo/detalle_libro.html',
+        {'libro': libro},
+    )
     raise Http404('No existe ese libro')
 
 # Create your views here.

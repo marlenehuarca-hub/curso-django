@@ -13,7 +13,7 @@
         data-titulo="{{ libro.titulo }}"
         data-disponible="{{ libro.disponible|lower }}">
         <a href="{% url 'detalle_libro' libro.id %}">{{ libro.titulo }}</a>
-        — {{ libro.autor }}
+        —
         {% if libro.disponible %}
         <span>Disponible</span>
         {% else %}

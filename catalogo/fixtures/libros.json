@@ -1,0 +1,134 @@
+[
+  {
+    "model": "catalogo.libro",
+    "pk": 1,
+    "fields": {
+      "titulo": "Don Quijote de la Mancha",
+      "anio": 1605,
+      "precio": "19.90",
+      "disponible": true,
+      "sinopsis": "Un hidalgo enloquecido por los libros de caballerías sale a recorrer La Mancha convencido de ser caballero andante."
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 2,
+    "fields": {
+      "titulo": "Novelas ejemplares",
+      "anio": 1613,
+      "precio": "12.50",
+      "disponible": true,
+      "sinopsis": "Doce relatos breves de amor, engaño y justicia en la España del siglo XVII."
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 3,
+    "fields": {
+      "titulo": "La Tribuna",
+      "anio": 1883,
+      "precio": "9.95",
+      "disponible": true,
+      "sinopsis": "Una joven obrera de una fábrica de tabacos se convierte en la voz de sus compañeras durante la agitación política de su ciudad."
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 4,
+    "fields": {
+      "titulo": "Los pazos de Ulloa",
+      "anio": 1886,
+      "precio": "10.50",
+      "disponible": false,
+      "sinopsis": "Un joven sacerdote llega a un viejo pazo gallego y descubre la violencia y las intrigas que dominan a la familia que lo habita."
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 5,
+    "fields": {
+      "titulo": "Cien años de soledad",
+      "anio": 1967,
+      "precio": "21.90",
+      "disponible": true,
+      "sinopsis": "La historia de siete generaciones de la familia Buendía en el pueblo imaginario de Macondo."
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 6,
+    "fields": {
+      "titulo": "Crónica de una muerte anunciada",
+      "anio": 1981,
+      "precio": "14.90",
+      "disponible": true,
+      "sinopsis": ""
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 7,
+    "fields": {
+      "titulo": "Rayuela",
+      "anio": 1963,
+      "precio": "18.50",
+      "disponible": true,
+      "sinopsis": "Un grupo de amigos entre París y Buenos Aires, en una novela que se puede leer en más de un orden."
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 8,
+    "fields": {
+      "titulo": "Los niños tontos",
+      "anio": 1956,
+      "precio": "11.90",
+      "disponible": true,
+      "sinopsis": "Relatos en los que la infancia aparece como un mundo de soledad, fantasía y crueldad."
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 9,
+    "fields": {
+      "titulo": "Los recuerdos del porvenir",
+      "anio": 1963,
+      "precio": "12.90",
+      "disponible": true,
+      "sinopsis": ""
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 10,
+    "fields": {
+      "titulo": "Ficciones",
+      "anio": 1944,
+      "precio": "13.50",
+      "disponible": false,
+      "sinopsis": "Cuentos de laberintos, bibliotecas infinitas y espejos que multiplican la realidad."
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 11,
+    "fields": {
+      "titulo": "Nada",
+      "anio": 1945,
+      "precio": "16.90",
+      "disponible": true,
+      "sinopsis": "Una joven llega a Barcelona tras la guerra y encuentra una casa familiar llena de tensiones."
+    }
+  },
+  {
+    "model": "catalogo.libro",
+    "pk": 12,
+    "fields": {
+      "titulo": "Primera memoria",
+      "anio": 1960,
+      "precio": "13.90",
+      "disponible": true,
+      "sinopsis": "En una isla durante la guerra civil, una adolescente descubre la hipocresía y la crueldad del mundo de los adultos."
+    }
+  }
+]

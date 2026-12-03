@@ -2,7 +2,7 @@
 {% block titulo %}{{ libro.titulo }}{% endblock %}
 {% block contenido %}
 <hi>{{ libro.titulo }}</hi>
-<p>{{ libro.autor }} ({{ libro.anio }})</p>
+<p>Publicado en {{ libro.anio }}</p>
 <p>Precio: {{ libro.precio|floatformat:2 }}  €</p>
 {% if libro.disponible %}
     <p>Disponible</p>
