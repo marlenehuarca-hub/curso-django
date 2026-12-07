@@ -4,4 +4,38 @@
 <hi>Biblioteca</hi>
 <p>Tenemos {{libros|length }} libros en el catálogo.</p>
 <p><a href="{% url 'lista_libros' %}">ver catálogo</a></p>
+<p>
+    <input type="text" id="buscador" placeholder="Buscar un libro">
+    <button type="button" id="buscar">Buscar</button>
+</p>
+<div id="resultados"></div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    $('#buscar').click(function () {
+        const texto = $('#buscador').val();
+        $('#resultados').text('Buscando...');
+        $.getJSON("{% url 'api_libros' %}", {q: texto}, function (datos) {
+            if (datos.libros.length === 0) {
+                $('#resultados').text('No se ha encontrado ningún libro.');
+                return;
+            }
+            const lista = $('<ul>');
+            $.each(datos.libros, function (i, libro) {
+                const enlace = $('<a>')
+                    .attr('href', '/libros/' + libro.id + '/')
+                    .text(libro.titulo);
+                let estado = 'Agotado';
+                if (libro.disponible) {
+                    estado = 'Dsiponible';
+                }
+                lista.append($('<li>').append(enlace).append(' — ' + estado));
+            });
+            $('#resultados').empty().append(lista);
+        }).fail(function () {
+            $('#resultados').text('No se ha podido buscar');
+    });
+    });
+</script>
 {% endblock %}

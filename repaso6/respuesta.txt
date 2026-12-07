@@ -1,0 +1,7 @@
+Marlene Huarca Guardia
+
+¿Qué hace la migración?
+
+Las migraciones permiten aplicar a la base de datos 
+los cambios realizados en los modelos, como crear
+tablas, añadir campos o modificar su estructura.

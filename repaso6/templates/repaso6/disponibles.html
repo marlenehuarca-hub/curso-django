@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block contenido %}
+
+<hi>Libros disponibles</hi>
+
+<ul>
+    {% for libro in libros %}
+        <li>{{ libro.titulo }} ({{ libro.anio }})</li>
+    {% empty %}
+        <li>No hay libros disponibles.</li>
+    {% endfor %}
+</ul>
+
+{% endblock %}
