@@ -2,12 +2,18 @@
 {% block titulo %}{{ libro.titulo }}{% endblock %}
 {% block contenido %}
 <hi>{{ libro.titulo }}</hi>
+{% if libro.autor %}
+<p>
+    Autor:
+    <a href="{% url 'lista_autores' %}">{{ libro.autor.nombre }}</a>
+</p>
+{% endif %}
 <p>Publicado en {{ libro.anio }}</p>
 <p>Precio: {{ libro.precio|floatformat:2 }}  €</p>
 {% if libro.disponible %}
     <p>Disponible</p>
 {% else %}
-    <p class="agotado"=>Agotado</p>
+    <p class="agotado">Agotado</p>
 {% endif %}
 <p>{{ libro.sipnosis|default:"Sin sipnosis todavia." }}</p>
 <p><a href="{% url 'lista_libros' %}">Volver al catálogo</a></p>

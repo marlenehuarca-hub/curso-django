@@ -1,0 +1,66 @@
+[
+  {
+    "model": "catalogo.autor",
+    "pk": 1,
+    "fields": {
+      "nombre": "Miguel de Cervantes",
+      "nacionalidad": "española"
+    }
+  },
+  {
+    "model": "catalogo.autor",
+    "pk": 2,
+    "fields": {
+      "nombre": "Emilia Pardo Bazán",
+      "nacionalidad": "española"
+    }
+  },
+  {
+    "model": "catalogo.autor",
+    "pk": 3,
+    "fields": {
+      "nombre": "Gabriel García Márquez",
+      "nacionalidad": "colombiana"
+    }
+  },
+  {
+    "model": "catalogo.autor",
+    "pk": 4,
+    "fields": {
+      "nombre": "Julio Cortázar",
+      "nacionalidad": "argentina"
+    }
+  },
+  {
+    "model": "catalogo.autor",
+    "pk": 5,
+    "fields": {
+      "nombre": "Elena Garro",
+      "nacionalidad": "mexicana"
+    }
+  },
+  {
+    "model": "catalogo.autor",
+    "pk": 6,
+    "fields": {
+      "nombre": "Jorge Luis Borges",
+      "nacionalidad": "argentina"
+    }
+  },
+  {
+    "model": "catalogo.autor",
+    "pk": 7,
+    "fields": {
+      "nombre": "Carmen Laforet",
+      "nacionalidad": "española"
+    }
+  },
+  {
+    "model": "catalogo.autor",
+    "pk": 8,
+    "fields": {
+      "nombre": "Ana María Matute",
+      "nacionalidad": "española"
+    }
+  }
+]

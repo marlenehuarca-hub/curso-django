@@ -1,0 +1,12 @@
+Marlene Huarca Guardia
+
+¿Por qué hay que validar en el servicio aunque
+el navegador ya valide?
+
+La validación en el navejador mejora la experiencia en la 
+navegación, ya que detecta errores de forma inmediata. Sin
+embargo el usuario puede introducir datos errados o modificar
+la informacion y es alli donde el servidor comprobara de manera 
+segura que la información introducida sea segura y que los
+datos introducidos puedan almacenarse de manera segura.
+Por ejemplo evitar que alguien envie una fecha invalida.

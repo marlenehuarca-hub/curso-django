@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block titulo %}Autores{% endblock %}
+{% block contenido %}
+<h1>Autores</h1>
+{% for autor in autores %}
+    <h2>
+        <a href="{% url 'detalle_autor' autor.pk %}">{{ autor.nombre }}</a>
+    </h2>
+    <p>Nacionalidad: {{ autor.nacionalidad|default:"desconocida" }}</p>
+    <ul>
+    {% for libro in autor.libros.all %}
+        <li>
+            <a href="{% url 'detalle_libro' libro.id %}">
+                {{ libro.titulo }}
+            </a>
+                ({{ libro.anio }})
+        </li>
+    {% empty %}
+        <li>Sin libros en el catálogo.</li>
+    {% endfor %}  
+    </ul>
+{% empty %}
+    <p>No hay autores todavìa.</p>
+{% endfor %}
+{% endblock %}
+    
+   

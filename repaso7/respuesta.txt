@@ -1,0 +1,7 @@
+Marlene HUarca GUardia
+
+¿Qué ventaja tiene AJAX frente a recargar la página?
+
+AJAX permite actualizar solo una parte de la página 
+sin recargarla completa, lo que hace que la navegación 
+sea más rápida y cómoda para el usuario.

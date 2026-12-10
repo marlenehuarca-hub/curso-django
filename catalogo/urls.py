@@ -10,6 +10,8 @@ urlpatterns = [
     path('sugerir/', views.sugerir, name='sugerir'),
     path('sugerir/gracias/', views.gracias, name='gracias'),
     path('api/libros/', views.api_libros, name='api_libros'),
+    path('autores/', views.lista_autores, name='lista_autores'),
+    path('autores/<int:pk>/', views.detalle_autor, name='detalle_autor'),
 
 ]
 

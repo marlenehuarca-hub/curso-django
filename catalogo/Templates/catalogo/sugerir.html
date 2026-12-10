@@ -1,10 +1,15 @@
 {% extends "Base.html" %}
 {% block titulo %}Sugerir un libro{% endblock %} 
 {% block contenido %}
-<hi>Sugerir un libro</hi>
+<h1>Sugerir un libro</h1>
+
 <form method="post" novalidate>
     {% csrf_token %}
     {{ form }}
     <button type="submit">Enviar sugerencia</button>
 </form>
+<p class="privacidad">
+    Tu email es opcional: solo sirve para responderte y no se publica.
+</p>
+
 {% endblock %}

@@ -2,7 +2,7 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.http import HttpResponse, JsonResponse
 from .datos import LIBROS
 from .forms import SugerenciaForm
-from .models import Libro
+from .models import Autor,Libro
 
 def inicio(request):
     libros = Libro.objects.all()
@@ -19,6 +19,7 @@ def sugerir(request):
     if request.method == 'POST':
         form = SugerenciaForm(request.POST)
         if form.is_valid():
+            form.save()
             return redirect('gracias')
         
             # Aquí puedes procesar los datos del formulario, por ejemplo, guardarlos en la base de datosreturn redirect('inicio')  # Redirige a la página de inicio después de enviar el formulario
@@ -53,7 +54,21 @@ def api_libros(request):
         })
     return JsonResponse({'libros': datos})
 
+def lista_autores(request):
+    autores = Autor.objects.all()
+    return render(
+        request,
+        'catalogo/autores.html',
+        {'autores': autores},
+        )
 
+def detalle_autor(request, pk):
+    autor = get_object_or_404(Autor, pk=pk)
+    return render(
+        request,
+        'catalogo/detalle_autor.html',
+        {'autor': autor},
+    )
 
 # Create your views here.
  

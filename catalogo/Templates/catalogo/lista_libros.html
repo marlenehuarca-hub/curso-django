@@ -1,30 +1,49 @@
 {% extends "base.html" %}
 {% load static %}
+
 {% block titulo %}Catálogo{% endblock %}
+
 {% block contenido %}
 <h1>Catálogo</h1>
+
 <p>
     <input type="text" id="filtro" placeholder="Filtrar por título">
     <button type="button" id="ocultar">Ocultar agotados</button>
 </p>
+
 <ul id="lista">
 {% for libro in libros %}
     <li class="libro"
         data-titulo="{{ libro.titulo }}"
         data-disponible="{{ libro.disponible|lower }}">
-        <a href="{% url 'detalle_libro' libro.id %}">{{ libro.titulo }}</a>
+
+        <a href="{% url 'detalle_libro' libro.id %}">
+            {{ libro.titulo }}
+        </a>
+
+        {% if libro.autor %}
+        de
+        <a href="{% url 'detalle_autor' libro.autor.pk %}">
+            {{ libro.autor.nombre }}
+        </a>
+        {% endif %}
+
         —
+
         {% if libro.disponible %}
         <span>Disponible</span>
         {% else %}
         <span class="agotado">Agotado</span>
         {% endif %}
     </li>
+
 {% empty %}
     <li>No hay libros en el catálogo.</li>
 {% endfor %}
 </ul>
+
 {% endblock %}
+
 {% block scripts %}
 <script src="{% static 'js/catalogo.js' %}"></script>
 {% endblock %}

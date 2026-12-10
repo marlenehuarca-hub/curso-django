@@ -29,3 +29,10 @@ footer {
     color: #666;
     padding: 20px;
 }
+.errorlist {
+    color: #b00020;
+}
+.privacidad {
+    color: #666;
+    font-size: 14px;
+}
