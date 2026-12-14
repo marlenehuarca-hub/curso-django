@@ -9,6 +9,17 @@
 </p>
 {% endif %}
 <p>Publicado en {{ libro.anio }}</p>
+<p>
+    Géneros:
+    {% for genero in libro.generos.all %}
+        {% if not forloop.first %}·{% endif %}
+        <a href="{% url 'detalle_genero' genero.id %}">
+            {{ genero.nombre }}
+        </a>
+    {% empty %}
+        Sin clasificar
+    {% endfor %}
+</p>
 <p>Precio: {{ libro.precio|floatformat:2 }}  €</p>
 {% if libro.disponible %}
     <p>Disponible</p>

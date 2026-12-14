@@ -1,0 +1,9 @@
+Marlene Huarca Guardia
+
+¿Para qué sirve related_name?
+
+related_name sirve para asignar un nombre personalizado 
+a la relación inversa entre modelos. Gracias a ello podemos 
+acceder a los objetos relacionados de forma más clara, 
+por ejemplo autor.libros.all() 
+en lugar de autor.libro_set.all().

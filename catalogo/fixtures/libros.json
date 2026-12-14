@@ -8,7 +8,11 @@
       "precio": "19.90",
       "disponible": true,
       "sinopsis": "Un hidalgo enloquecido por los libros de caballerías sale a recorrer La Mancha convencido de ser caballero andante.",
-      "autor": 1
+      "autor": 1,
+      "generos": [
+        1,
+        3
+      ]
     }
   },
   {
@@ -20,7 +24,11 @@
       "precio": "12.50",
       "disponible": true,
       "sinopsis": "Doce relatos breves de amor, engaño y justicia en la España del siglo XVII.",
-      "autor": 1
+      "autor": 1,
+      "generos": [
+        2,
+        3
+      ]
     }
   },
   {
@@ -32,7 +40,12 @@
       "precio": "9.95",
       "disponible": true,
       "sinopsis": "Una joven obrera de una fábrica de tabacos se convierte en la voz de sus compañeras durante la agitación política de su ciudad.",
-      "autor": 2
+      "autor": 2,
+      "generos": [
+        1,
+        3,
+        5
+      ]
     }
   },
   {
@@ -44,7 +57,12 @@
       "precio": "10.50",
       "disponible": false,
       "sinopsis": "Un joven sacerdote llega a un viejo pazo gallego y descubre la violencia y las intrigas que dominan a la familia que lo habita.",
-      "autor": 2
+      "autor": 2,
+      "generos": [
+        1,
+        3,
+        5
+      ]
     }
   },
   {
@@ -56,7 +74,11 @@
       "precio": "21.90",
       "disponible": true,
       "sinopsis": "La historia de siete generaciones de la familia Buendía en el pueblo imaginario de Macondo.",
-      "autor": 3
+      "autor": 3,
+      "generos": [
+        1,
+        4
+      ]
     }
   },
   {
@@ -68,7 +90,10 @@
       "precio": "14.90",
       "disponible": true,
       "sinopsis": "",
-      "autor": 3
+      "autor": 3,
+      "generos": [
+        1
+      ]
     }
   },
   {
@@ -80,7 +105,10 @@
       "precio": "18.50",
       "disponible": true,
       "sinopsis": "Un grupo de amigos entre París y Buenos Aires, en una novela que se puede leer en más de un orden.",
-      "autor": 4
+      "autor": 4,
+      "generos": [
+        1
+      ]
     }
   },
   {
@@ -92,7 +120,10 @@
       "precio": "11.90",
       "disponible": true,
       "sinopsis": "Relatos en los que la infancia aparece como un mundo de soledad, fantasía y crueldad.",
-      "autor": 8
+      "autor": 8,
+      "generos": [
+        2
+      ]
     }
   },
   {
@@ -104,7 +135,11 @@
       "precio": "12.90",
       "disponible": true,
       "sinopsis": "",
-      "autor": 5
+      "autor": 5,
+      "generos": [
+        1,
+        4
+      ]
     }
   },
   {
@@ -116,7 +151,10 @@
       "precio": "13.50",
       "disponible": false,
       "sinopsis": "Cuentos de laberintos, bibliotecas infinitas y espejos que multiplican la realidad.",
-      "autor": 6
+      "autor": 6,
+      "generos": [
+        2
+      ]
     }
   },
   {
@@ -128,7 +166,10 @@
       "precio": "16.90",
       "disponible": true,
       "sinopsis": "Una joven llega a Barcelona tras la guerra y encuentra una casa familiar llena de tensiones.",
-      "autor": 7
+      "autor": 7,
+      "generos": [
+        1
+      ]
     }
   },
   {
@@ -140,7 +181,10 @@
       "precio": "13.90",
       "disponible": true,
       "sinopsis": "En una isla durante la guerra civil, una adolescente descubre la hipocresía y la crueldad del mundo de los adultos.",
-      "autor": 8
+      "autor": 8,
+      "generos": [
+        1
+      ]
     }
   }
 ]

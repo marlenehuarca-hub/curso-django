@@ -13,6 +13,15 @@
 
 <ul id="lista">
 {% for libro in libros %}
+<br>
+<small>
+    {% for genero in libro.generos.all %}
+        {% if not forloop.first %}·{% endif %}
+        <a href="{% url 'detalle_genero' genero.pk %}">
+            {{ genero.nombre }}
+        </a>
+    {% endfor %}
+</small>
     <li class="libro"
         data-titulo="{{ libro.titulo }}"
         data-disponible="{{ libro.disponible|lower }}">

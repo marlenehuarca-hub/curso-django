@@ -1,0 +1,37 @@
+[
+  {
+    "model": "catalogo.genero",
+    "pk": 1,
+    "fields": {
+      "nombre": "Novela"
+    }
+  },
+  {
+    "model": "catalogo.genero",
+    "pk": 2,
+    "fields": {
+      "nombre": "Relatos"
+    }
+  },
+  {
+    "model": "catalogo.genero",
+    "pk": 3,
+    "fields": {
+      "nombre": "Clásicos"
+    }
+  },
+  {
+    "model": "catalogo.genero",
+    "pk": 4,
+    "fields": {
+      "nombre": "Realismo mágico"
+    }
+  },
+  {
+    "model": "catalogo.genero",
+    "pk": 5,
+    "fields": {
+      "nombre": "Novela realista"
+    }
+  }
+]

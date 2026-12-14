@@ -2,14 +2,18 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.http import HttpResponse, JsonResponse
 from .datos import LIBROS
 from .forms import SugerenciaForm
-from .models import Autor,Libro
+from .models import Autor, Genero, Libro
 
 def inicio(request):
     libros = Libro.objects.all()
     return render(request, 'catalogo/inicio.html', {'libros': libros})
 
 def lista_libros(request):
-    libros = Libro.objects.all()
+    libros = Libro.objects.select_related('autor')
+    libros = libros.prefetch_related('generos')
+    genero = request.GET.get('genero')
+    if genero and genero.isdigit():
+        libros = libros.filter(generos__pk=genero)
     return render(request, 'catalogo/lista_libros.html',{'libros': libros})
 
 def libros_disponibles(request):
@@ -68,6 +72,14 @@ def detalle_autor(request, pk):
         request,
         'catalogo/detalle_autor.html',
         {'autor': autor},
+    )
+
+def detalle_genero(request, pk):
+    genero = get_object_or_404(Genero, pk=pk)
+    return render(
+        request,
+        'catalogo/detalle_genero.html',
+        {'genero': genero},
     )
 
 # Create your views here.
