@@ -1,0 +1,9 @@
+Marlene Huarca Guardia
+
+«¿Qué hace @login_required cuando alguien sin sesión
+abre tu página protegida?»
+
+Cuando una persona intenta entrar a una página protegida
+sin haber iniciado sesión, @login_required no le permite acceder 
+y la lleva a la página de inicio de sesión. Una ves introducido
+el usuario y contraseña  correctamente, puede acceder a la página.

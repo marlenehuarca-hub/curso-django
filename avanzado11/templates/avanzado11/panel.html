@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block titulo %}Panel de bibliotecarios{% endblock %}
+
+{% block contenido %}
+<h1>Panel de bibliotecarios</h1>
+<p>Si ves esta página, puedes añadir libros y ver las sugerencias.</p>
+<p>Sugerencias recibidas: {{ sugerencias|length }}</p>
+<ul>
+    {% for sugerencia in sugerencias %}
+        <li>{{ sugerencia.titulo }} - {{ sugerencia.autor }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

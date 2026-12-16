@@ -37,6 +37,8 @@ urlpatterns = [
     path('repaso8/',include('repaso8.urls')),
     path('repaso9/',include('repaso9.urls')),
     path('repaso10/',include('repaso10.urls')),
+    path('repaso11/',include('repaso11.urls')),
+    path("", include("avanzado11.urls")),
 ]
 
     
