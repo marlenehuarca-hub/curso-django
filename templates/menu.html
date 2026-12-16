@@ -2,4 +2,7 @@
     <a href="{% url 'inicio' %}">Inicio</a>
     <a href="{% url 'lista_libros' %}">Catálogo</a>
     <a href="{% url 'sugerir' %}">Sugerir un libro</a>
+    {% if user.is_authenticated %}
+        <a href="{% url 'lista_sugerencias' %}">Sugerencias</a>
+    {% endif %}
 </nav>

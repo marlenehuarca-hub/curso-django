@@ -13,6 +13,7 @@ urlpatterns = [
     path('autores/', views.lista_autores, name='lista_autores'),
     path('autores/<int:pk>/', views.detalle_autor, name='detalle_autor'),
     path('generos/<int:pk>/', views.detalle_genero, name='detalle_genero'),
-
+    path('sugerencias/', views.lista_sugerencias, name='lista_sugerencias'),
+    path('cuenta/nueva', views.crear_cuenta, name='crear_cuenta'),
 ]
 

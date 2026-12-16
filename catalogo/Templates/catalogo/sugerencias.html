@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block titulo %}Sugerencias{% endblock %}
+{% block contenido %}
+<h1>Sugerencias recibidas</h1>
+<ul>
+{% for sugerencia in sugerencias %}
+    <li>
+        {{ sugerencia.titulo }} — {{ sugerencia.autor }}
+        ({{ sugerencia.anio }}) · {{ sugerencia.fecha|date:"d/m/Y H:i" }}
+    </li>
+{% empty %}
+    <li>Todavía no hay sugerencias.</li>
+{% endfor %}
+</ul>
+{% endblock %}

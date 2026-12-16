@@ -1,0 +1,10 @@
+Marlene Huarca Guardia
+
+¿Qué es el problema de las N+1 consultas?
+
+El problema de las N+1 consultas ocurre cuando
+se realiza una consulta para obtener varios objetos y
+después una consulta adicional por cada uno de ellos
+para acceder a datos relacionados. Esto aumenta innecesariamente
+el número de consultas a la base de datos y reduce el rendimiento. 
+Se puede evitar utilizando select_related() o prefetch_related().

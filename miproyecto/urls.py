@@ -15,11 +15,18 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
+from django.contrib.auth.views import LoginView, LogoutView
 from django.contrib.admin import views
 from django.urls import path,include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path(
+        'login/',
+        LoginView.as_view(template_name='login.html'), 
+        name='login'
+    ),
+    path("logout/", LogoutView.as_view(next_page='login'), name='logout'),
     path('',include('catalogo.urls')),
     path('repaso3/',include('repaso3.urls')),
     path('repaso2/',include('repaso2.urls')),
@@ -29,6 +36,7 @@ urlpatterns = [
     path('repaso7/',include('repaso7.urls')),
     path('repaso8/',include('repaso8.urls')),
     path('repaso9/',include('repaso9.urls')),
+    path('repaso10/',include('repaso10.urls')),
 ]
 
     

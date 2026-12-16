@@ -1,8 +1,9 @@
+from django.contrib.auth.decorators import login_required
+from django.contrib.auth.forms import UserCreationForm
 from django.shortcuts import get_object_or_404, redirect, render
-from django.http import HttpResponse, JsonResponse
-from .datos import LIBROS
+from django.http import HttpResponse, JsonResponse, request
+from .models import Autor, Genero, Libro, Sugerencia
 from .forms import SugerenciaForm
-from .models import Autor, Genero, Libro
 
 def inicio(request):
     libros = Libro.objects.all()
@@ -82,6 +83,25 @@ def detalle_genero(request, pk):
         {'genero': genero},
     )
 
+@login_required
+def lista_sugerencias(request):
+    sugerencias = Sugerencia.objects.order_by('-fecha')
+    return render(
+        request,
+        'catalogo/sugerencias.html',
+        {'sugerencias': sugerencias},
+)
+
+def crear_cuenta(request):
+    if request.method == 'POST':
+        form = UserCreationForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect('login')
+    else:
+        form = UserCreationForm()
+
+    return render(request, 'catalogo/crear_cuenta.html', {'form': form})
 # Create your views here.
  
 

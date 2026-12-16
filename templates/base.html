@@ -2,21 +2,38 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>{% block titulo %}Biblioteca{% endblock %} · Biblioteca</title>
-<link rel="stylesheet" href="{% static 'css/estilos.css' %}">
+    <meta charset="UTF-8">
+    <title>{% block titulo %}Biblioteca{% endblock %} · Biblioteca</title>
+    <link rel="stylesheet" href="{% static 'css/estilos.css' %}">
 </head>
 <body>
-{% include "menu.html" %}
-<main>
-{% block contenido %}
-{% endblock %}
-</main>
-<footer>
-<p>Biblioteca del curso de Django</p>
-</footer>
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-{% block scripts %}
-{% endblock %}
+    <div>
+        {% if user.is_authenticated %}
+            Hola, {{ user.username }}
+            <form method="post" action="{% url 'logout' %}"
+                  style="display: inline;">
+                {% csrf_token %}
+                <button type="submit">Cerrar sesión</button>
+            </form>
+        {% else %}
+            <a href="{% url 'login' %}">Iniciar sesión</a>
+        {% endif %}
+    </div>
+
+    {% include "menu.html" %}
+
+    <main>
+        {% block contenido %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p>Biblioteca del curso de Django</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    {% block scripts %}
+    {% endblock %}
 </body>
 </html>
