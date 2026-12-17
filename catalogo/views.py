@@ -2,12 +2,19 @@ from django.contrib.auth.decorators import login_required
 from django.contrib.auth.forms import UserCreationForm
 from django.shortcuts import get_object_or_404, redirect, render
 from django.http import HttpResponse, JsonResponse, request
+from django.views.decorators.http import require_POST
 from .models import Autor, Genero, Libro, Sugerencia
 from .forms import SugerenciaForm
 
 def inicio(request):
     libros = Libro.objects.all()
-    return render(request, 'catalogo/inicio.html', {'libros': libros})
+    vistos = []
+    for pk in reversed(request.session.get('vistos', [])):
+        libro = Libro.objects.filter(pk=pk).first()
+        if libro:
+            vistos.append(libro)
+    contexto = {'libros': libros, 'vistos': vistos}
+    return render(request, 'catalogo/inicio.html', contexto)
 
 def lista_libros(request):
     libros = Libro.objects.select_related('autor')
@@ -38,6 +45,14 @@ def gracias(request):
 
 def detalle_libro(request, pk):
     libro = get_object_or_404(Libro, pk=pk)
+    fichas = request.session.get('fichas_vistas', 0)
+    vistos = request.session.get('libros_vistos', [])
+    if libro.pk in vistos:
+        vistos.remove(libro.pk)
+    vistos.append(libro.pk)
+    vistos = vistos[-5:]  
+    request.session['vistos'] = vistos
+    request.session['fichas_vistas'] = fichas + 1
     return render(
         request,
         'catalogo/detalle_libro.html',
@@ -102,6 +117,16 @@ def crear_cuenta(request):
         form = UserCreationForm()
 
     return render(request, 'catalogo/crear_cuenta.html', {'form': form})
+
+@require_POST
+def borrar_vistos(request):
+    request.session.pop('vistos', None)
+    return redirect('inicio')
+
+def cambiar_tema(request, tema):
+    if tema in ('claro', 'oscuro'):
+        request.session['tema'] = tema
+    return redirect('inicio')
 # Create your views here.
  
 

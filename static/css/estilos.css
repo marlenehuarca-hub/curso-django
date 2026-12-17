@@ -36,3 +36,31 @@ footer {
     color: #666;
     font-size: 14px;
 }
+
+nav span {
+    color: #fff;
+    margin-left: 20px;
+}
+
+body.oscuro {
+    background-color: #1a1a1a;
+    color: #eeeeee;
+}
+body.oscuro h1,
+body.oscuro h2 {
+    color: #ffffff;
+}
+body.oscuro a {
+    color: #8ab4f8;
+}
+body.oscuro nav a {
+    color: #ffffff;
+}
+body.oscuro .agotado,
+body.oscuro .errorlist {
+    color: #ff8a80;
+}
+body.oscuro .privacidad,
+body.oscuro footer {
+    color: #bbbbbb;
+}

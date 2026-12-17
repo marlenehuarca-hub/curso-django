@@ -5,4 +5,7 @@
     {% if user.is_authenticated %}
         <a href="{% url 'lista_sugerencias' %}">Sugerencias</a>
     {% endif %}
+    <span>
+        Fichas vistas: {{ request.session.fichas_vistas|default:0 }}
+    </span>
 </nav>

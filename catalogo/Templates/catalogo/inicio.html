@@ -4,6 +4,20 @@
 <hi>Biblioteca</hi>
 <p>Tenemos {{libros|length }} libros en el catálogo.</p>
 <p><a href="{% url 'lista_libros' %}">ver catálogo</a></p>
+{% if vistos %}
+<h2>Vistos recientemente</h2>
+<ul>
+    {% for libro in vistos %}
+        <li>
+            <a href="{% url 'detalle_libro' libro.pk %}">{{ libro.titulo }}</a>
+        </li>
+        {% endfor %}
+</ul>
+{% endif %}
+<form method="post" action="{% url 'borrar_vistos' %}">
+    {% csrf_token %}
+    <button type="submit">Borrar historial</button>
+</form>
 <p>
     <input type="text" id="buscador" placeholder="Buscar un libro">
     <button type="button" id="buscar">Buscar</button>

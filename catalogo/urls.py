@@ -14,6 +14,8 @@ urlpatterns = [
     path('autores/<int:pk>/', views.detalle_autor, name='detalle_autor'),
     path('generos/<int:pk>/', views.detalle_genero, name='detalle_genero'),
     path('sugerencias/', views.lista_sugerencias, name='lista_sugerencias'),
+    path('vistos/borrar/', views.borrar_vistos, name='borrar_vistos'),
+    path('tema/<str:tema>/', views.cambiar_tema, name='cambiar_tema'),
     path('cuenta/nueva', views.crear_cuenta, name='crear_cuenta'),
 ]
 
