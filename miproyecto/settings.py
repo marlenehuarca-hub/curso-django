@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     'repaso9',
     'repaso10',
     'repaso11',
+    'repaso12',
     'avanzado11',
     'avanzado10',
     'django.contrib.admin',

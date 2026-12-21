@@ -1,0 +1,9 @@
+Marlene Huarca Guardia
+
+«¿Dónde se guardan realmente los datos de la sesión y qué
+guarda la cookie del navegador?»
+
+Los datos de la sesión se guardan en el servidor, 
+en la base de datos. El navegador solo guarda una cookie 
+llamada sessionid, que sirve para reconocer nuestra sesión 
+y recordar la información.
