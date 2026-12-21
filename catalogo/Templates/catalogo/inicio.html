@@ -33,7 +33,7 @@
         $.getJSON("{% url 'api_libros' %}", {q: texto}, function (datos) {
             if (datos.libros.length === 0) {
                 $('#resultados').text('No se ha encontrado ningún libro.');
-                return;
+                return; 
             }
             const lista = $('<ul>');
             $.each(datos.libros, function (i, libro) {
